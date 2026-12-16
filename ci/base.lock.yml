@@ -3,9 +3,9 @@ header:
 overrides:
     repos:
         oe-core:
-            commit: 7e9debc901dc4d246c2d6da3628fda662956460d
+            commit: 39019629a4ad25557f120ec98305a4a2ad6a8558
         bitbake:
-            commit: cb9e4d26cbb11fcf0c063366e3e3cba4fd642588
+            commit: 0861e6e5ba87923b9c20e2878c3920b969e3f556
         meta-arm:
             commit: 89d606beca149b80b7dc7b4c0cb5fab66ce329b9
         meta-openembedded:
